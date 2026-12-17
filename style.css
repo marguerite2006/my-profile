@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+body {
+    background-color: #F7EFE9;
+    font-family: Arial, sans-serif;
+    color: #444444;
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    color: #803F52;
+    font-size: 42px;
+}
+
+h2 {
+    color: #803F52;
+    font-size: 26px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    line-height: 2;
+}
+
+img {
+    border-radius: 12px;
+    max-width: 100%;
+}
+
+a {
+    color: #803F52;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #D497AA;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.card {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.photo-profil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.button {
+    display: inline-block;
+    background-color: #803F52;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+.button:hover {
+    background-color: #D497AA;
+    color: white;
+}
+
+.voyages {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.voyages figure {
+    margin: 0;
+}
+
+.voyages img {
+    width: 350px;
+    height: 240px;
+    object-fit: cover;
+}
+
+figcaption {
+    color: #803F52;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+html {
+    scroll-behavior: smooth;
+    
+}@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .voyages img {
+        width: 100%;
+        height: auto;
+    }
+}
